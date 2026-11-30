@@ -4,7 +4,7 @@
 
 In diesem Praxisauftrag setzt ihr eine automatisierte Pipeline auf, die mittels **Terraform** die Basis-Infrastruktur (VPC, Subnets, Security Groups, EC2-Instanzen für Master und Worker Nodes) in AWS bereitstellt und anschliessend via **Ansible** und dem **AWS EC2 Dynamic Inventory** einen funktionsfähigen **Kubernetes-Cluster** mit Rollen (`kubernetes_all_nodes`, `kubernetes_master`, `kubernetes_network`, `helm_install`, `kubernetes_argoCD`, etc.) provisioniert.
 
-Das Setup basiert auf der Integration von Terraform Remote State Management (AWS S3 & DynamoDB) und Idempotenz in CI/CD-Pipelines.
+Das Setup basiert auf der Integration von Terraform Remote State Management (AWS S3) und Idempotenz in CI/CD-Pipelines.
 
 ---
 
