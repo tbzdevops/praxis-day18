@@ -138,3 +138,10 @@ Ihr könnt die Erfüllung der Kriterien jederzeit lokal überprüfen:
 ```bash
 bash .github/classroom/grade.sh
 ```
+
+---
+
+## Musterlösung
+
+Die offizielle Referenz- und Musterlösung zu diesem Praxisauftrag findet ihr hier:  
+👉 [Musterlösung Tag 18 (GitHub)](https://github.com/tbzdevops/musterloesungen-praxisauftraege/tree/day_18_solution/)
